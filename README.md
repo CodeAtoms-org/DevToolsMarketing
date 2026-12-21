@@ -335,6 +335,7 @@ start reading articles on the latest in developer tools, databases, and SaaS at 
 - [Developer Influencer Marketing](https://www.developereconomics.com/blog/developer-influencer-marketing) - Insights on influencer marketing specifically for reaching developers.
 
 ### Platforms
+- [B2B Influencers](https://b2binfluencer.marketing/youtube-channels/topic/software-engineering/) - Find software engineering YouTube channels and review previous sponsors before pitching a developer tool.
 - [GitHub Stars](https://stars.github.com/) - GitHub's program for recognizing exceptional developers in the community.
 
 ## Podcast Marketing
