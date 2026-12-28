@@ -140,6 +140,7 @@ This section provides comprehensive insights and strategies for marketing to dev
 ### Tools
 - [Buffer](https://buffer.com/) - Social media management platform.
 - [Hootsuite](https://hootsuite.com/) - Social media marketing and management dashboard.
+- [Sofia](https://docs.sofia-post.com/en/developers/mcp-clients) - Draft and schedule social posts from an MCP client with connected social accounts.
 - [Typefully](https://typefully.com) - Write, schedule, and publish posts for LinkedIn, Mastodon, and 𝕏.
 - [TweetDeck](https://tweetdeck.twitter.com/) - Twitter dashboard for managing multiple accounts and scheduling tweets.
 
